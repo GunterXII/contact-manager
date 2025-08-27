@@ -1,0 +1,75 @@
+/*
+  File: ContactCard.css
+  Stile minimal e moderno per la card del singolo contatto
+*/
+
+/* ContactCard.css */
+.contact-item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 14px;
+  border-radius: 10px;
+  transition: background 120ms ease, box-shadow 120ms ease;
+}
+
+.contact-item:hover {
+  background: rgba(15,23,36,0.02);
+}
+
+.avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(2,6,23,0.04);
+}
+
+.contact-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.contact-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  min-width: 0;
+}
+
+.contact-name {
+  font-weight: 700;
+  font-size: 15px;
+  color: #0f1724;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.contact-email {
+  font-size: 13px;
+  color: #475569;
+  margin-top: 4px;
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #ef4444; /* rosso per la trash */
+}
+
+.icon-btn:focus {
+  outline: 3px solid rgba(239,68,68,0.12);
+}
+
+/* responsive */
+@media (max-width: 560px) {
+  .contact-item { padding: 10px; }
+  .avatar { width: 46px; height: 46px; }
+  .contact-name { font-size: 14px; }
+}
